@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>АртДент — стоматология в центре Петрозаводска (демо)</title>
+<meta name="description" content="Стоматология АртДент на проспекте Ленина, 9: лечение, имплантация, коронки, отбеливание, детская стоматология. Бесплатная консультация. Рейтинг 5,0 в 2ГИС.">
+<meta name="theme-color" content="#FBF8F3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap"></noscript>
+<style>
+:root{
+ --bg:#FBF8F3;--bg2:#F3ECE1;--card:#fff;--ink:#1D2829;--ink2:#465253;--mute:#848b88;
+ --gold:#B08544;--gold2:#D9B878;--goldd:#8E6A33;--teal:#4F9497;--teals:#E3F0EF;--line:rgba(29,40,41,.10);
+ --gg:linear-gradient(115deg,#8E6A33 0%,#D9B878 38%,#F2DFB3 52%,#B08544 72%,#E2C58C 100%);
+ --sh:0 20px 50px -24px rgba(60,45,20,.28);--r:24px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden;-webkit-text-size-adjust:100%}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+body{font:16px/1.6 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;width:100%;max-width:100%}
+main,footer,.demo{overflow-x:hidden}
+@supports (overflow:clip){main,footer,.demo{overflow-x:clip}}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.eyebrow:before{content:"";width:28px;height:1.5px;background:var(--gg)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5vw,58px);margin:14px 0 18px}
+h2 em,h1 em{font-style:italic;background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s ease-in-out infinite}
+h1 em,h2 em{background-image:linear-gradient(115deg,#7a5626 0%,#A67C3E 40%,#CDA463 55%,#8E6A33 100%)}
+.qz h2 em,.cc h2 em{background-image:var(--gg)}
+@keyframes shine{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+.lead{font-size:18px;color:var(--ink2);max-width:640px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 28px;border-radius:999px;font-weight:700;font-size:15.5px;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;white-space:nowrap}
+.btn-gold{background:var(--gg);background-size:180% 100%;color:#2a1e0c;box-shadow:0 14px 30px -12px rgba(176,133,68,.65)}
+.btn-gold:hover{transform:translateY(-2px);background-position:100% 0}
+.btn-line{background:transparent;border:1.5px solid rgba(29,40,41,.22);color:var(--ink)}
+.btn-line:hover{border-color:var(--gold);color:var(--goldd)}
+.btn-dark{background:var(--ink);color:#fff}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* demo bar */
+.demo{background:var(--ink);color:#e9e2d4;font-size:12.5px;text-align:center;padding:8px 16px;line-height:1.4}
+.demo b{color:var(--gold2);font-weight:700}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(251,248,243,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.sc{border-color:var(--line);box-shadow:0 10px 30px -22px rgba(0,0,0,.25)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.logo{display:flex;align-items:center;gap:12px;min-width:0}
+.logo .mk{width:42px;height:42px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--gg);box-shadow:0 8px 20px -8px rgba(176,133,68,.7)}
+.logo .mk svg{width:22px;height:22px}
+.logo b{display:block;font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:700;font-style:italic;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:3px}
+nav.mn{display:flex;gap:28px;font-size:14.5px;font-weight:600;color:var(--ink2)}
+nav.mn a{position:relative;padding:6px 0}
+nav.mn a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1.5px;background:var(--gg);transition:right .3s}
+nav.mn a:hover{color:var(--ink)}nav.mn a:hover:after{right:0}
+.hr{display:flex;align-items:center;gap:14px}
+.hphone{font-weight:800;font-size:15px;white-space:nowrap}
+.hphone small{display:block;font-size:11px;font-weight:600;color:var(--mute);text-align:right}
+.hd .btn{height:46px;padding:0 20px;font-size:14px}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex:none}
+.burger i{display:block;width:18px;height:1.5px;background:var(--ink);position:relative}
+.burger i:before,.burger i:after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink)}
+.burger i:before{top:-6px}.burger i:after{top:6px}
+.mnav{position:fixed;inset:0;z-index:60;background:#FBF8F3;display:none;flex-direction:column;padding:96px 28px 40px;gap:6px}
+.mnav.on{display:flex}
+.mnav a{font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:600;padding:6px 0;border-bottom:1px solid var(--line)}
+.mnav .x{position:absolute;top:18px;right:20px;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-size:26px;cursor:pointer}
+.mnav a.btn{margin-top:22px;width:100%;font-family:Manrope,sans-serif;font-size:16px;font-weight:700;border-bottom:0;padding:0 20px;height:56px}
+
+/* hero */
+.hero{padding:56px 0 80px;overflow:hidden}
+.hero:before{content:"";position:absolute;top:-180px;right:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(217,184,120,.28),rgba(217,184,120,0) 65%);pointer-events:none}
+.hg{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(44px,6.2vw,86px);margin:18px 0 22px}
+.hero .lead{margin-bottom:30px}
+.hbtn{display:flex;gap:12px;flex-wrap:wrap}
+.hstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:38px;max-width:560px}
+.hs{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.hs b{display:block;font-family:"Cormorant Garamond",serif;font-size:32px;line-height:1;font-weight:700}
+.hs b span{color:var(--gold)}
+.hs small{display:block;font-size:12.5px;color:var(--mute);margin-top:6px;line-height:1.35}
+.hpic{position:relative;min-width:0}
+.hpic .ph{border-radius:32px 32px 32px 140px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:var(--sh);position:relative}
+.hpic .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.14) translate(-2%,-1%)}}
+.hpic .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(20,16,10,.35))}
+.fc{position:absolute;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.9);border-radius:18px;padding:14px 16px;box-shadow:0 18px 40px -20px rgba(0,0,0,.35);display:flex;align-items:center;gap:12px;animation:fl 6s ease-in-out infinite}
+.fc .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--teals);color:var(--teal);flex:none}
+.fc b{display:block;font-size:14px;line-height:1.25}
+.fc small{display:block;font-size:12px;color:var(--mute)}
+.fc1{left:-26px;bottom:70px}
+.fc2{right:-18px;top:46px;animation-delay:-3s}
+.fc2 .ic{background:#F6EBD5;color:var(--goldd)}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* marquee */
+.mq{border-block:1px solid var(--line);background:#fff;overflow:hidden;padding:18px 0}
+.mq div{display:flex;gap:48px;width:max-content;animation:mq 38s linear infinite}
+.mq span{font-family:"Cormorant Garamond",serif;font-size:26px;font-style:italic;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:48px;color:var(--ink2)}
+.mq span:after{content:"✦";font-style:normal;font-size:14px;color:var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px}
+.wc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;transition:transform .35s,box-shadow .35s}
+.wc:hover{transform:translateY(-6px);box-shadow:var(--sh)}
+.wc .n{font-family:"Cormorant Garamond",serif;font-size:46px;line-height:1;font-weight:700;background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wc h3{font-size:25px;margin:14px 0 8px}
+.wc p{font-size:14.5px;color:var(--ink2)}
+
+/* quiz */
+.qz{background:var(--ink);color:#f3ede2;border-radius:36px;padding:56px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;overflow:hidden;position:relative}
+.qz:before{content:"";position:absolute;right:-160px;bottom:-200px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(217,184,120,.22),rgba(217,184,120,0) 65%);pointer-events:none}
+.qz>*{min-width:0;position:relative}
+.qz h2{color:#fff}
+.qzimg{margin-top:30px;border-radius:22px;overflow:hidden;aspect-ratio:16/10;border:1px solid rgba(255,255,255,.1)}
+.qzimg img{width:100%;height:100%;object-fit:cover}
+.qz .lead{color:#cfc8bb}
+.qopts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.qo{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12);cursor:pointer;text-align:left;transition:.25s;min-width:0}
+.qo:hover{border-color:rgba(217,184,120,.6)}
+.qo.on{background:rgba(217,184,120,.14);border-color:var(--gold2)}
+.qo .e{width:42px;height:42px;border-radius:12px;background:rgba(217,184,120,.16);display:grid;place-items:center;flex:none;color:var(--gold2)}
+.qo b{display:block;font-size:15px;line-height:1.25;overflow-wrap:anywhere}
+.qo small{display:block;font-size:12.5px;color:#aaa395}
+.qres{margin-top:18px;background:#fff;color:var(--ink);border-radius:22px;padding:24px;min-height:220px}
+.qres h3{font-size:28px;margin-bottom:4px}
+.qres .qn{font-size:13.5px;color:var(--mute);margin-bottom:14px}
+.qres ul{list-style:none;border-top:1px solid var(--line)}
+.qres li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.qres li span{min-width:0}
+.qres li b{white-space:nowrap;color:var(--goldd)}
+.qres .btn{width:100%;margin-top:18px}
+.qres .ph0{display:grid;place-items:center;text-align:center;color:var(--mute);min-height:170px;font-size:15px}
+
+/* prices */
+.ptabs{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 22px}
+.ptabs button{height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:14px;cursor:pointer;transition:.2s}
+.ptabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:22px;align-items:start}
+.plist{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:10px 28px}
+.pr{display:flex;align-items:baseline;gap:14px;padding:18px 0;border-bottom:1px dashed rgba(29,40,41,.14)}
+.pr:last-child{border-bottom:0}
+.pr div{flex:1;min-width:0}
+.pr b{display:block;font-size:16px;font-weight:700;line-height:1.35}
+.pr small{display:block;font-size:13px;color:var(--mute);margin-top:3px}
+.pr .pv{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:700;white-space:nowrap;color:var(--goldd)}
+.pnote{font-size:12.5px;color:var(--mute);margin-top:12px}
+.pside{border-radius:var(--r);overflow:hidden;position:relative;min-height:440px;box-shadow:var(--sh);background:#ddd}
+.pside img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pside .pc{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:18px;padding:20px}
+.pside .pc h3{font-size:26px}
+.pside .pc p{font-size:14px;color:var(--ink2);margin:6px 0 14px}
+.pside .pc .btn{width:100%;height:50px}
+
+/* implant banner */
+.imp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:36px;overflow:hidden;background:var(--bg2);box-shadow:var(--sh)}
+.imp>*{min-width:0}
+.imp .it{padding:56px}
+.imp .big{font-family:"Cormorant Garamond",serif;font-size:clamp(46px,6vw,78px);font-weight:700;line-height:1}
+.imp .big small{display:block;font-family:Manrope,sans-serif;font-size:14px;font-weight:600;color:var(--mute);margin-top:10px;line-height:1.4}
+.imp ul{list-style:none;margin:22px 0 28px;display:grid;gap:10px}
+.imp li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:var(--ink2)}
+.imp li:before{content:"";width:20px;height:20px;flex:none;border-radius:50%;margin-top:2px;background:var(--gg)}
+.imp .ip{position:relative;min-height:420px}
+.imp .ip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* team */
+.team{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.team>*{min-width:0}
+.tph{border-radius:140px 32px 32px 32px;overflow:hidden;aspect-ratio:5/4;box-shadow:var(--sh)}
+.tph img{width:100%;height:100%;object-fit:cover}
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:24px 0}
+.spec span{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px;font-weight:600;display:flex;gap:10px;align-items:center}
+.spec span:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);flex:none}
+.tq{border-left:2px solid var(--gold2);padding:4px 0 4px 18px;font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic;line-height:1.35;color:var(--ink2)}
+.tq small{display:block;font-family:Manrope,sans-serif;font-style:normal;font-size:13px;color:var(--mute);margin-top:8px}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;grid-auto-flow:dense;gap:14px;margin-top:40px}
+.gal a{border-radius:20px;overflow:hidden;position:relative;background:#e9e2d6}
+.gal a img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.gal a:hover img{transform:scale(1.06)}
+.gal a span{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;opacity:0;transform:translateY(6px);transition:.3s}
+.gal a:hover span{opacity:1;transform:none}
+.g1{grid-column:span 2;grid-row:span 2}.g2{grid-row:span 2}.g5{grid-column:span 2}
+
+/* reviews */
+.rvh{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.rate{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px 22px}
+.rate b{font-family:"Cormorant Garamond",serif;font-size:56px;line-height:1;font-weight:700}
+.rate .st{color:var(--gold);letter-spacing:2px;font-size:18px}
+.rate small{display:block;font-size:13px;color:var(--mute)}
+.rvg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:38px}
+.rv{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:14px}
+.rv .st{color:var(--gold);letter-spacing:2px}
+.rv p{font-size:15px;color:var(--ink2);flex:1}
+.rv .au{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:700}
+.rv .au i{width:40px;height:40px;border-radius:50%;background:var(--teals);color:var(--teal);display:grid;place-items:center;font-style:normal;font-weight:800;flex:none}
+.rv .au small{display:block;font-weight:500;color:var(--mute);font-size:12.5px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tags span{font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink2)}
+
+/* booking */
+.bk{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:start}
+.bk>*{min-width:0}
+.bkcard{background:#fff;border:1px solid var(--line);border-radius:32px;padding:34px;box-shadow:var(--sh)}
+.fl{display:block;margin-bottom:18px;min-width:0}
+.fl>span{display:block;font-size:13px;font-weight:800;margin-bottom:8px;color:var(--ink2)}
+.fl input,.fl select,.fl textarea{display:block;width:100%;min-width:0;height:54px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);padding:0 16px;outline:none;transition:border-color .2s;-webkit-appearance:none;appearance:none}
+.fl select{background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.fl textarea{height:96px;padding:14px 16px;resize:vertical}
+.fl input:focus,.fl select:focus,.fl textarea:focus{border-color:var(--gold)}
+.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.days{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.day{border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:8px 4px;text-align:center;cursor:pointer;transition:.2s;min-width:0}
+.day small{display:block;font-size:11px;color:var(--mute);text-transform:uppercase;font-weight:700}
+.day b{display:block;font-size:19px;line-height:1.2}
+.day.on{background:var(--ink);border-color:var(--ink);color:#fff}.day.on small{color:var(--gold2)}
+.times{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.tm{height:42px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-weight:700;font-size:14px;cursor:pointer;transition:.2s;min-width:0}
+.tm.on{background:var(--gg);border-color:transparent;color:#2a1e0c}
+.tm:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.bkcard .btn{width:100%}
+.tnote{display:block;font-size:12px;color:var(--mute);margin-top:8px;line-height:1.4}
+.pd{font-size:12px;color:var(--mute);margin-top:12px;text-align:center}
+.bki{display:grid;gap:14px}
+.bki .it{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px}
+.bki .it .ic{width:44px;height:44px;border-radius:14px;background:var(--teals);color:var(--teal);display:grid;place-items:center;flex:none}
+.bki .it b{display:block;font-size:15.5px}
+.bki .it small{display:block;font-size:14px;color:var(--ink2)}
+.bki .it a{color:var(--goldd);font-weight:700}
+
+/* contacts */
+.ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px}
+.ct>*{min-width:0}
+.cc{background:var(--ink);color:#efe8dc;border-radius:32px;padding:40px}
+.cc h2{color:#fff}
+.cr{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.cr:last-of-type{border-bottom:0}
+.cr .ic{width:42px;height:42px;border-radius:12px;background:rgba(217,184,120,.15);color:var(--gold2);display:grid;place-items:center;flex:none}
+.cr small{display:block;font-size:12.5px;color:#a49d90}
+.cr b{display:block;font-size:16px;color:#fff}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;font-size:15px}
+.hours span:nth-child(odd){color:#a49d90}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.soc a{height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.18);display:inline-flex;align-items:center;font-weight:700;font-size:14px;color:#fff}
+.soc a:hover{border-color:var(--gold2)}
+.map{border-radius:32px;overflow:hidden;min-height:460px;position:relative;background:#e8e2d8;box-shadow:var(--sh)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.75) contrast(1.02)}
+.routes{position:absolute;left:16px;right:16px;bottom:30px;display:flex;gap:10px;flex-wrap:wrap}
+.routes a{flex:1;min-width:0;height:48px;border-radius:999px;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;box-shadow:0 10px 24px -12px rgba(0,0,0,.35);white-space:nowrap;padding:0 14px}
+
+/* faq */
+.faq{max-width:860px;margin:40px auto 0}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:24px 44px 24px 0;font-size:19px;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:500;font-size:20px;transition:.3s;color:var(--gold)}
+.faq details[open] summary:after{transform:translateY(-50%) rotate(45deg)}
+.faq p{color:var(--ink2);padding:0 0 24px;max-width:760px}
+
+footer{padding:44px 0 120px;border-top:1px solid var(--line);color:var(--mute);font-size:13.5px}
+.ft{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.warn{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2);margin-top:16px;font-weight:700}
+
+/* mobile bar */
+.mbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;gap:10px;padding:8px;border-radius:999px;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 40px -14px rgba(0,0,0,.35);padding-bottom:calc(8px + env(safe-area-inset-bottom)/2)}
+.mbar .btn{flex:1;height:50px;min-width:0;padding:0 14px;font-size:15px}
+
+/* modal + lightbox */
+.modal{position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.mbox{background:#fff;border-radius:28px;max-width:500px;width:100%;padding:32px;position:relative;max-height:calc(100vh - 32px);overflow:auto;animation:pop .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.mbox h3{font-size:36px;margin-bottom:6px;padding-right:40px}
+.mbox p{color:var(--ink2);font-size:15px;margin-bottom:14px}
+.mbox pre{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px;font:13.5px/1.55 Manrope,sans-serif;color:var(--ink2);margin-bottom:16px;max-height:220px;overflow:auto}
+.mbox .bt{display:grid;gap:10px}
+.mbox .bt .btn{width:100%}
+.mclose{position:absolute;right:16px;top:16px;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:22px;line-height:1}
+#lb{position:fixed;inset:0;z-index:210;background:rgba(15,13,10,.94);display:none;align-items:center;justify-content:center;padding:60px 70px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;border-radius:14px}
+#lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:52px;height:52px;border-radius:50%;cursor:pointer;font-size:26px}
+#lb .x{top:16px;right:16px}#lb .pv{left:14px;top:50%;transform:translateY(-50%)}#lb .nx{right:14px;top:50%;transform:translateY(-50%)}
+
+@media (max-width:1080px){
+ nav.mn{display:none}.burger{display:flex}
+ .why{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rvg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .rvg .rv:nth-child(3){display:none}
+}
+@media (max-width:900px){
+ section{padding:72px 0}
+ .hg,.qz,.pgrid,.imp,.team,.bk,.ct{grid-template-columns:minmax(0,1fr)}
+ .hero{padding:28px 0 56px}
+ .hpic{order:-1}
+ .hpic .ph{aspect-ratio:4/3.3;border-radius:28px 28px 28px 90px}
+ .fc1{left:10px;bottom:-20px}.fc2{right:10px;top:16px}
+ .hero h1{margin-top:44px}
+ .qz{padding:34px 22px;border-radius:28px;gap:26px}
+ .qzimg{display:none}
+ .imp .it{padding:34px 24px}.imp .ip{min-height:280px;order:-1}
+ .pside{min-height:380px}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}
+ .g5{grid-column:span 2}
+ .rvg{grid-template-columns:minmax(0,1fr)}.rvg .rv:nth-child(3){display:flex}
+ .map{min-height:380px}
+ .cc{padding:30px 24px}
+}
+@media (max-width:640px){
+ .wrap{padding:0 16px}
+ .btn{white-space:normal;height:auto;min-height:54px;padding:12px 22px;line-height:1.25;text-align:center}
+ .hd{height:66px}
+ .hphone,.hd .btn{display:none}
+ .logo b{font-size:25px}.logo .mk{width:38px;height:38px}
+ .hero h1{font-size:42px;margin-top:40px}
+ .eyebrow{letter-spacing:.13em;font-size:11.5px}
+ .lead{font-size:16.5px}
+ .hbtn .btn{flex:1 1 100%}
+ .hstats{gap:8px}.hs{padding:12px 10px}.hs b{font-size:26px}.hs small{font-size:11.5px}
+ .fc{padding:10px 12px;border-radius:14px;gap:10px}.fc .ic{width:34px;height:34px;border-radius:10px}.fc b{font-size:13px}.fc small{font-size:11px}
+ .mq span{font-size:21px}
+ .why{grid-template-columns:minmax(0,1fr);gap:12px}
+ .wc{padding:20px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 16px;align-items:start}
+ .wc .n{grid-row:span 2;font-size:38px;min-width:50px}
+ .wc h3{margin:2px 0 4px;font-size:23px}
+ .qopts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .qo{padding:12px 10px;gap:10px;border-radius:14px;min-height:62px}
+ .qo .e{width:34px;height:34px;border-radius:10px}
+ .qo .e svg{width:18px;height:18px}
+ .qo b{font-size:13.5px}
+ .qo small{display:none}
+ .qres{padding:20px 18px}
+ .plist{padding:4px 18px}
+ .pr{flex-wrap:wrap;gap:4px 14px;padding:15px 0}
+ .pr .pv{font-size:23px}
+ .ptabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ptabs button{height:42px;padding:0 10px;font-size:13.5px}
+ section{padding:64px 0}
+ .spec{gap:8px}.spec span{padding:10px 10px;font-size:12.5px;gap:8px;line-height:1.3}
+ .tph{border-radius:90px 24px 24px 24px}
+ .bkcard{padding:22px 16px;border-radius:24px}
+ .f2{grid-template-columns:minmax(0,1fr);gap:0}
+ .days{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .times{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .rate b{font-size:46px}
+ .routes{flex-direction:column}.routes a{flex:none;width:100%}
+ .soc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.soc a{justify-content:center;padding:0 6px;font-size:13px}
+ .mbar{display:flex}
+ .mbox{padding:26px 18px}
+ #lb{padding:56px 10px}
+ #lb .pv,#lb .nx{top:auto;bottom:14px;transform:none}
+ .faq summary{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="demo"><b>Демо-версия.</b> Сайт подготовлен как предложение для стоматологии «АртДент» и пока не является её официальным сайтом.</div>
+
+<header id="hdr">
+ <div class="wrap hd">
+  <a href="#top" class="logo" aria-label="АртДент">
+   <span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="#2a1e0c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3.5c-2.6 0-4 2-4 4.6 0 2.4 1 3.9 1.6 5.6.7 2.1.9 6.8 2.7 6.8 1.6 0 1.5-4.5 4.2-4.5s2.6 4.5 4.2 4.5c1.8 0 2-4.7 2.7-6.8.6-1.7 1.6-3.2 1.6-5.6 0-2.6-1.4-4.6-4-4.6-1.9 0-2.8 1.2-4.5 1.2S9.4 3.5 7.5 3.5z"/></svg></span>
+   <span><b>АртДент</b><small>стоматология</small></span>
+  </a>
+  <nav class="mn"><a href="#services">Услуги и цены</a><a href="#quiz">Подбор лечения</a><a href="#clinic">Клиника</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+  <div class="hr">
+   <a class="hphone" href="tel:+79587090707">+7 958 709-07-07<small>Пн–Пт 9–21, Сб–Вс 10–17</small></a>
+   <a href="#booking" class="btn btn-gold">Записаться</a>
+   <button class="burger" id="burger" aria-label="Меню"><i></i></button>
+  </div>
+ </div>
+</header>
+<div class="mnav" id="mnav">
+ <button class="x" aria-label="Закрыть">×</button>
+ <a href="#services">Услуги и цены</a><a href="#quiz">Подбор лечения</a><a href="#clinic">Клиника</a><a href="#reviews">Отзывы</a><a href="#booking">Запись</a><a href="#contacts">Контакты</a>
+ <a href="tel:+79587090707" class="btn btn-gold">Позвонить в клинику</a>
+</div>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hg">
+  <div class="reveal">
+   <div class="eyebrow">Петрозаводск · пр. Ленина, 9</div>
+   <h1>Здоровая улыбка <em>без страха</em> и&nbsp;боли</h1>
+   <p class="lead">Новая современная стоматология в центре города. Лечим под микроскопом, делаем КТ на месте, ставим импланты и коронки. Первая консультация бесплатно.</p>
+   <div class="hbtn">
+    <a href="#booking" class="btn btn-gold">Записаться на бесплатную консультацию</a>
+    <a href="#services" class="btn btn-line">Смотреть цены</a>
+   </div>
+   <div class="hstats">
+    <div class="hs"><b>5,0<span>★</span></b><small>рейтинг в 2ГИС, 104 отзыва</small></div>
+    <div class="hs"><b>0 ₽</b><small>консультация и план лечения</small></div>
+    <div class="hs"><b>2026</b><small>номинант премии 2ГИС</small></div>
+   </div>
+  </div>
+  <div class="hpic reveal">
+   <div class="ph"><img data-p="hero" data-w="1280" alt="Ресепшен стоматологии АртДент" fetchpriority="high"></div>
+   <div class="fc fc1"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><span><b>Лечение под микроскопом</b><small>взрослым и детям</small></span></div>
+   <div class="fc fc2"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M3 12h18"/></svg></span><span><b>Неотложная помощь</b><small>примем в день обращения</small></span></div>
+  </div>
+ </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section>
+ <div class="wrap">
+  <div class="reveal"><div class="eyebrow">Почему АртДент</div><h2>Стоматология, в которую <em>не страшно</em> идти</h2><p class="lead">Пациенты в отзывах чаще всего пишут три вещи: не больно, всё объяснили и красиво внутри.</p></div>
+  <div class="why">
+   <div class="wc reveal"><div class="n">01</div><h3>Бесплатная консультация</h3><p>Осмотрим, сделаем снимок, расскажем про варианты лечения и их стоимость. Без навязывания лишнего.</p></div>
+   <div class="wc reveal"><div class="n">02</div><h3>Без боли</h3><p>Современная анестезия и бережные методы. Даже дети уходят от нас спокойными.</p></div>
+   <div class="wc reveal"><div class="n">03</div><h3>Точная диагностика</h3><p>КТ зубов, прицельные снимки и лечение под микроскопом прямо в клинике.</p></div>
+   <div class="wc reveal"><div class="n">04</div><h3>Вся семья в одном месте</h3><p>Терапевты, хирурги, ортопеды, ортодонты, пародонтолог и детские стоматологи.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="quiz" style="padding-top:20px">
+ <div class="wrap">
+  <div class="qz reveal">
+   <div>
+    <div class="eyebrow">Подбор лечения</div>
+    <h2>Что вас <em>беспокоит?</em></h2>
+    <p class="lead">Выберите ситуацию, и мы покажем, какое лечение обычно подходит и сколько оно стоит по нашему прайсу. Точный план врач составит на бесплатной консультации.</p>
+    <div class="qzimg"><img data-p="logo" data-w="960" alt="Логотип АртДент в холле клиники"></div>
+   </div>
+   <div>
+    <div class="qopts" id="qopts"></div>
+    <div class="qres" id="qres"><div class="ph0">Выберите вариант слева, и здесь появится подходящее лечение с ценами</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <div class="reveal"><div class="eyebrow">Услуги и цены</div><h2>Честные цены <em>без сюрпризов</em></h2><p class="lead">Стоимость называем до начала лечения. Оплата картой, наличными, по QR-коду или через банк.</p></div>
+  <div class="ptabs reveal" id="ptabs"></div>
+  <div class="pgrid">
+   <div class="reveal"><div class="plist" id="plist"></div><div class="pnote">Цены указаны по прайсу клиники и не являются публичной офертой. Точную стоимость врач назовёт после осмотра.</div></div>
+   <div class="pside reveal"><img data-p="blue" data-w="960" alt="Кабинет стоматологии"><div class="pc"><h3>Не знаете, что нужно?</h3><p>Приходите на бесплатную консультацию: осмотрим и составим план лечения с ценами.</p><a href="#booking" class="btn btn-gold">Записаться бесплатно</a></div></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="imp reveal">
+   <div class="it">
+    <div class="eyebrow">Имплантация All-on-4</div>
+    <h2 style="margin-bottom:10px">Все зубы снова <em>на месте</em></h2>
+    <div class="big">от 120 000 ₽<small>точную стоимость врач рассчитает после КТ</small></div>
+    <ul>
+     <li>Полный зубной ряд на четырёх имплантах</li>
+     <li>КТ и планирование лечения прямо в клинике</li>
+     <li>Можно есть, улыбаться и говорить без съёмных протезов</li>
+    </ul>
+    <a href="#booking" class="btn btn-dark" data-svc="Имплантация All-on-4">Узнать подробнее на консультации</a>
+   </div>
+   <div class="ip"><img data-p="beige" data-w="1080" alt="Кабинет хирурга"></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap team">
+  <div class="tph reveal"><img data-p="doc" data-w="1080" alt="Врач стоматологии АртДент"></div>
+  <div class="reveal">
+   <div class="eyebrow">Наши врачи</div>
+   <h2>Врачи, которым <em>доверяют</em></h2>
+   <p class="lead">Объясняем каждый этап, составляем понятный план лечения и доводим результат до идеала.</p>
+   <div class="spec"><span>Стоматологи-терапевты</span><span>Хирурги и имплантологи</span><span>Ортопеды</span><span>Ортодонты</span><span>Пародонтолог</span><span>Детские стоматологи</span></div>
+   <div class="tq">«Внимательный и очень компетентный специалист: аккуратный осмотр, понятные объяснения по каждому этапу и чёткий план лечения».<small>Мария Г., отзыв в 2ГИС</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="clinic" style="background:var(--bg2)">
+ <div class="wrap">
+  <div class="reveal"><div class="eyebrow">Клиника</div><h2>Красиво, светло <em>и спокойно</em></h2><p class="lead">Новая клиника в самом центре Петрозаводска. Мрамор, мягкий свет, уютная зона ожидания и современные кабинеты.</p></div>
+  <div class="gal" id="gal"></div>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap">
+  <div class="rvh reveal">
+   <div><div class="eyebrow">Отзывы</div><h2 style="margin-bottom:0">Что говорят <em>пациенты</em></h2></div>
+   <div class="rate"><b>5,0</b><div><div class="st">★★★★★</div><small>104 отзыва и 136 оценок в 2ГИС</small></div></div>
+  </div>
+  <div class="rvg" id="rvg"></div>
+  <div class="tags reveal"><span>Хорошие врачи</span><span>Вежливый персонал</span><span>Современное оборудование</span><span>Быстро и безболезненно</span><span>Приемлемые цены</span><span>Красивый интерьер</span></div>
+ </div>
+</section>
+
+<section id="booking" style="background:var(--bg2)">
+ <div class="wrap bk">
+  <div class="reveal">
+   <div class="eyebrow">Онлайн-запись</div>
+   <h2>Запишитесь <em>онлайн</em></h2>
+   <p class="lead" style="margin-bottom:26px">Выберите услугу, день и удобное время. Администратор перезвонит и подтвердит запись.</p>
+   <div class="bki">
+    <div class="it"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg></span><span><b>Первая консультация бесплатно</b><small>осмотр и план лечения с ценами</small></span></div>
+    <div class="it"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>Без выходных</b><small>Пн–Пт 9:00–21:00, Сб–Вс 10:00–17:00</small></span></div>
+    <div class="it"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><b>Болит прямо сейчас?</b><small>Звоните: <a href="tel:+79587090707">+7 958 709-07-07</a>, примем в день обращения</small></span></div>
+   </div>
+  </div>
+  <form class="bkcard reveal" id="form" novalidate>
+   <label class="fl"><span>Услуга</span><select name="svc" id="svc"></select></label>
+   <div class="fl"><span>День</span><div class="days" id="days"></div></div>
+   <div class="fl"><span>Время</span><div class="times" id="times"></div><small class="tnote">Зачёркнутое время занято. В демо занятость условная, на сайте она берётся из расписания клиники.</small></div>
+   <div class="f2">
+    <label class="fl"><span>Имя</span><input name="name" autocomplete="name" placeholder="Как к вам обращаться" maxlength="60"></label>
+    <label class="fl"><span>Телефон *</span><input name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" maxlength="30"></label>
+   </div>
+   <label class="fl"><span>Комментарий</span><textarea name="comment" placeholder="Например: болит зуб снизу слева, нужна запись с ребёнком"></textarea></label>
+   <button class="btn btn-gold" type="submit">Записаться</button>
+   <div class="pd">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</div>
+  </form>
+ </div>
+</section>
+
+<section id="contacts">
+ <div class="wrap ct">
+  <div class="cc reveal">
+   <div class="eyebrow">Контакты</div>
+   <h2>Мы в самом <em>центре</em></h2>
+   <div class="cr"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Адрес</small><b>Петрозаводск, проспект Ленина, 9</b></span></div>
+   <div class="cr"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Телефон</small><b><a href="tel:+79587090707">+7 958 709-07-07</a></b></span></div>
+   <div class="cr"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Режим работы</small><span class="hours"><span>Пн–Пт</span><span>9:00–21:00</span><span>Сб–Вс</span><span>10:00–17:00</span></span></span></div>
+   <div class="soc"><a href="https://wa.me/79587090707" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/+79587090707" target="_blank" rel="noopener">Telegram</a><a href="https://vk.ru/artdent.petrozavodsk" target="_blank" rel="noopener">ВКонтакте</a></div>
+  </div>
+  <div class="map reveal">
+   <iframe loading="lazy" title="АртДент на карте" src="https://www.openstreetmap.org/export/embed.html?bbox=34.3589%2C61.7889%2C34.3810%2C61.7951&amp;layer=mapnik&amp;marker=61.791981%2C34.369944"></iframe>
+   <div class="routes"><a target="_blank" rel="noopener" href="https://yandex.ru/maps/?rtext=~61.791981%2C34.369944&amp;rtt=auto">Маршрут в Яндекс Картах</a><a target="_blank" rel="noopener" href="https://2gis.ru/petrozavodsk/firm/70000001090099632">Открыть в 2ГИС</a></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div style="text-align:center" class="reveal"><div class="eyebrow">Вопросы</div><h2>Частые <em>вопросы</em></h2></div>
+  <div class="faq">
+   <details open><summary>Сколько стоит консультация?</summary><p>Первая консультация бесплатная. Врач осмотрит, при необходимости сделает снимок и составит план лечения с ценами.</p></details>
+   <details><summary>Будет больно?</summary><p>Мы используем современную анестезию и бережные методы лечения. В отзывах пациенты чаще всего пишут «быстро и безболезненно».</p></details>
+   <details><summary>Можно прийти с ребёнком?</summary><p>Да. У нас есть детские стоматологи-терапевты, хирург и ортодонт. Лечим и под микроскопом, если нужно.</p></details>
+   <details><summary>Есть ли у вас КТ?</summary><p>Да, КТ и прицельные снимки делаем прямо в клинике, никуда ехать не нужно.</p></details>
+   <details><summary>Работаете в выходные?</summary><p>Да, без выходных: Пн–Пт с 9:00 до 21:00, Сб–Вс с 10:00 до 17:00. При острой боли примем в день обращения.</p></details>
+   <details><summary>Как можно оплатить?</summary><p>Картой, наличными, по QR-коду или через банк.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="ft"><span>© 2026 Стоматология «АртДент», Петрозаводск, проспект Ленина, 9</span><a href="tel:+79587090707">+7 958 709-07-07</a></div>
+  <div class="warn">Имеются противопоказания. Необходима консультация специалиста.</div>
+ </div>
+</footer>
+
+<div class="mbar"><a href="tel:+79587090707" class="btn btn-line" style="background:#fff">Позвонить</a><a href="#booking" class="btn btn-gold">Записаться</a></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mh">
+ <div class="mbox">
+  <button class="mclose" type="button" aria-label="Закрыть" data-close>×</button>
+  <h3 id="mh">Заявка готова</h3>
+  <p>Отправьте её в удобный мессенджер, и администратор подтвердит время. Текст заявки уже скопирован.</p>
+  <pre id="mtext"></pre>
+  <div class="bt">
+   <a class="btn btn-gold" id="mwa" href="https://wa.me/79587090707" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+   <a class="btn btn-line" href="https://t.me/+79587090707" target="_blank" rel="noopener">Отправить в Telegram</a>
+   <a class="btn btn-line" href="tel:+79587090707">Позвонить</a>
+  </div>
+ </div>
+</div>
+<div id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="Закрыть">×</button><button class="pv" aria-label="Назад">‹</button><img alt=""><button class="nx" aria-label="Вперёд">›</button></div>
+
+<script>
+/* фото из группы клиники ВКонтакте */
+const LAND='32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2500x1667';
+const PORT='32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1080x1620,1280x1920,1440x2160,1667x2500';
+const P={
+ hero:['40','ig2/FjWfpWjJu0jeCwIIIV7InoRMTBS_Ta-vPNPbQj9-xQB1-dj9yBrHxnVACXqpIChJHBj0pmqCa2dQDZVb4HOErEw5pGug3Q',1,'Ресепшен'],
+ logo:['8','ig2/9vx8HTCyXmT_ve36t8EUyLTqOdq36tyLWhtn4DPmz-A8R_TfxWc8HYmRBYd_xo2A5_WAx7AK8n8bGRnkqwipcY49wdahJA',1,'Логотип клиники'],
+ rec2:['80','ig2/i9F_Gt0n3bsHwmKFOfQi9Yw1ISIbryv_NR4r5WU2UAyWO8O3B2m_954TQrKUnPwYwnRTuBGc1w-bR89MxLcAaBM8AhnvvQ',1,'Ресепшен'],
+ blue:['69','ig2/LqqiccNPNFnI27xp2nKmA868unVHLnzHbWS2RwmQ26t2hl89noIetJ3OlJ10hInehL9nF9YDhpBjxD7_k7VOR1e5vOt8yg',1,'Кабинет терапевта'],
+ beige:['56','ig2/YzJlGODNfTNiHCTx9Jeuaa9kgLoIgCIealW_mm-XGjNGUD60JPkf6O0u3NxkhIiCI8q-TArIwBYny5cQ8SUpuLMk',1,'Кабинет'],
+ pink:['66','ig2/CfoUib2ZfuDS8DAokiVhlao799CFqo2_Ksfm8dL2FtInTx1uE5xkM2kV2xxOpyXub_z8SebqG6-oomeAFx4woFVs',1,'Кабинет врача'],
+ lounge:['39','ig2/fq_dLQ-xG7623o73abhrUotuK8mIU6ClgEcQ3bI_JydedIfOPEwPfRD6u8Ni9dQ7Ei9ztfc-HAL_4E6Nkt-EYciz',1,'Зона ожидания'],
+ recp:['46','ig2/O5JnoGWVHjIgz3mUYKlrpOHlk-aIqtSHzMLGY_ziW4zCloWXqmkklwW-kY3e02UFa-lIIvrdDeqQlUhDLyCeMyLL',0,'Ресепшен'],
+ bluep:['56','ig2/CRjYy172372xvez7iyJSTUmwkCJsokSchfvRDwZanXtWz656hYaj1OAIJQpMxt4fFx_PtizPHfnxHNhcIwOzxfi9',0,'Кабинет'],
+ pinkp:['47','ig2/NJ31lwVbZ8YLUTvL5iVwfJXnz-2bUb4qTVvZH55riB8eP2QkPIWK7kmqajzTvEl3hN8nYeSkiextNGRVHGNkvTe3',0,'Кабинет'],
+ beigep:['82','ig2/zfBf_Hc1qk0X9chP5WxAw3GXQOzHZ_qnFfbJ0sDdMbHIBpQ8e-q8jiIPHgleZRxJ7b-jE-SIe0pqR0cV20r3K31D',0,'Кабинет'],
+ steril:['52','ig2/e1D9zkqDSbxrK0xaotJta4lJwZPfAOtFRmeteDSov5B-lbUgHKl5YB9DOONMaycBg_QoXDyHmZDVsuXMjJKAy10o',0,'Стерилизация'],
+ tv:['68','ig2/EgkbsoxbR7MRd2UV5Jbof19vQvEgDQ1CKgjkuO7XlqN1s-RJ2Fp1xDhnRCGWL2zwgNhC6V4tPLr46jWaGMDc_l3m',1,'Холл'],
+ ext:['54','ig2/tSnarBlo41Y2qxzA5iwzVEWzn3XBXwtRDBYJEYLEWD4Vm_SjqsfcgDV09hLRLD86Y_s7AHbkUMiR2yZarwWNwIsN',1,'Вход в клинику'],
+ loungep:['9','ig2/p1D2GuCOnoqSMX_Cd5rr2JshNFzLZoSU7kb2c2_jok8hdqnGMDWXownBYXZ22JKjbkQDJFWGUXl4RdxSXFZjj1F5foPG-A',0,'Зона ожидания'],
+ doc:['51','ig2/8yDL0sleuj0053yvUkfgi2rT6w10QBd3n0-Aqgz0GBCEtjhQw_bFIWJro6zetw5gpPINbQwkHYLjYz24eyHIYem8EBV2OQ',1,'Врач клиники']
+};
+const ALT=['40','56','52','80','69','47','9','8','46'];
+addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG'||!/vkuserphoto|userapi/.test(i.src))return;const n=+(i.dataset.try||0);if(n>=ALT.length+1)return;i.dataset.try=n+1;if(n===ALT.length){i.src=i.src.replace('vkuserphoto.ru','userapi.com');return}i.src=i.src.replace(/sun9-\d+/,'sun9-'+ALT[n])},true);
+function src(k,w){const p=P[k];const as=p[2]?LAND:PORT;const mx=p[2]?2500:1667;let u='https://sun9-'+p[0]+'.vkuserphoto.ru/s/v1/'+p[1]+'.jpg?quality=95&as='+as;if(w&&w<mx)u+='&cs='+w+'x0';return u}
+document.querySelectorAll('img[data-p]').forEach(i=>{i.src=src(i.dataset.p,+i.dataset.w||960);if(!i.getAttribute('fetchpriority'))i.loading='lazy';i.decoding='async'});
+const $=id=>document.getElementById(id);
+
+/* header, menu */
+const hdr=$('hdr');addEventListener('scroll',()=>hdr.classList.toggle('sc',scrollY>10),{passive:true});
+const mnav=$('mnav');$('burger').onclick=()=>mnav.classList.add('on');mnav.onclick=e=>{if(e.target.closest('a')||e.target.closest('.x'))mnav.classList.remove('on')};
+
+/* marquee */
+(()=>{const w=['Лечение под микроскопом','Имплантация','КТ зубов','Коронки из циркония','Отбеливание','Профгигиена','Детская стоматология','Ортодонтия'];const h=w.map(x=>'<span>'+x+'</span>').join('');$('mq').innerHTML=h+h})();
+
+/* цены: из группы клиники ВКонтакте и 2ГИС */
+const PR={
+ 'Терапия':[['Консультация стоматолога','осмотр и план лечения','бесплатно'],['Лечение кариеса','с современной анестезией','от 8 000 ₽'],['Лечение пульпита или периодонтита','в два посещения','от 20 000 ₽'],['Эстетическая реставрация зуба','восстановление формы и цвета','от 8 000 ₽']],
+ 'Хирургия':[['Удаление зуба','простое','от 4 110 ₽'],['Удаление зуба мудрости','','6 810 ₽'],['Имплантация All-on-4','полный зубной ряд на 4 имплантах','от 120 000 ₽']],
+ 'Ортопедия':[['Коронка из диоксида циркония','прочная и естественная на вид','от 32 500 ₽'],['Коронка металлокерамическая','','от 22 000 ₽'],['Вкладка, винир, полукоронка','керамическая облицовка','от 26 500 ₽'],['Частичный пластиночный протез','','от 19 000 ₽']],
+ 'Гигиена и эстетика':[['Профессиональная гигиена','чистка, полировка, рекомендации','5 000 ₽'],['Профессиональное отбеливание Fläsh','','20 000 ₽'],['Эстетическая реставрация зуба','','от 8 000 ₽']]
+};
+const SV=[...new Set(Object.values(PR).flat().map(r=>r[0]))];
+$('ptabs').innerHTML=Object.keys(PR).map((k,i)=>'<button type="button"'+(i?'':' class="on"')+' data-k="'+k+'">'+k+'</button>').join('');
+function showP(k){$('plist').innerHTML=PR[k].map(r=>'<div class="pr"><div><b>'+r[0]+'</b>'+(r[1]?'<small>'+r[1]+'</small>':'')+'</div><span class="pv">'+r[2]+'</span></div>').join('')}
+$('ptabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('ptabs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));showP(b.dataset.k)};showP('Терапия');
+
+/* подбор лечения */
+const IC={tooth:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3.5c-2.6 0-4 2-4 4.6 0 2.4 1 3.9 1.6 5.6.7 2.1.9 6.8 2.7 6.8 1.6 0 1.5-4.5 4.2-4.5s2.6 4.5 4.2 4.5c1.8 0 2-4.7 2.7-6.8.6-1.7 1.6-3.2 1.6-5.6 0-2.6-1.4-4.6-4-4.6-1.9 0-2.8 1.2-4.5 1.2S9.4 3.5 7.5 3.5z"/></svg>',spark:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>',plus:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>',bolt:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>',kid:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg>',drop:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>'};
+const QZ=[
+ ['pain','bolt','Болит зуб','острая или ноющая боль','Лечение зуба','Чаще всего это кариес или пульпит. Сначала снимок, потом лечение с анестезией.',[['Консультация и снимок','бесплатно'],['Лечение кариеса','от 8 000 ₽'],['Лечение пульпита','от 20 000 ₽']],'Лечение кариеса'],
+ ['lost','plus','Нет зуба','один или несколько','Восстановление зубов','Подберём вариант под ваш случай и бюджет: коронка, протез или имплантация.',[['Коронка металлокерамическая','от 22 000 ₽'],['Коронка из циркония','от 32 500 ₽'],['Частичный протез','от 19 000 ₽'],['Имплантация All-on-4','от 120 000 ₽']],'Коронка из диоксида циркония'],
+ ['white','spark','Хочу белые зубы','улыбка ярче и ровнее','Эстетика улыбки','Начинаем с профгигиены, затем отбеливание или реставрация.',[['Профессиональная гигиена','5 000 ₽'],['Отбеливание Fläsh','20 000 ₽'],['Эстетическая реставрация','от 8 000 ₽']],'Профессиональное отбеливание Fläsh'],
+ ['remove','tooth','Удалить зуб','в том числе мудрости','Удаление зуба','Удаляем аккуратно и под надёжной анестезией, даже сложные зубы мудрости.',[['Удаление простое','от 4 110 ₽'],['Удаление зуба мудрости','6 810 ₽']],'Удаление зуба мудрости'],
+ ['clean','drop','Чистка зубов','профилактика раз в полгода','Профгигиена','Снимаем налёт и камень, полируем и даём рекомендации по уходу.',[['Профессиональная гигиена','5 000 ₽'],['Консультация','бесплатно']],'Профессиональная гигиена'],
+ ['kid','kid','Лечение ребёнку','бережно и без слёз','Детская стоматология','Детские терапевт, хирург и ортодонт. Объясняем ребёнку всё спокойно и понятно.',[['Консультация детского стоматолога','бесплатно'],['Стоимость лечения','после осмотра']],'Консультация стоматолога']
+];
+$('qopts').innerHTML=QZ.map(q=>'<button type="button" class="qo" data-q="'+q[0]+'"><span class="e">'+IC[q[1]]+'</span><span><b>'+q[2]+'</b><small>'+q[3]+'</small></span></button>').join('');
+$('qopts').onclick=e=>{const b=e.target.closest('.qo');if(!b)return;$('qopts').querySelectorAll('.qo').forEach(x=>x.classList.toggle('on',x===b));const q=QZ.find(x=>x[0]===b.dataset.q);
+ $('qres').innerHTML='<h3>'+q[4]+'</h3><div class="qn">'+q[5]+'</div><ul>'+q[6].map(r=>'<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>').join('')+'</ul><a href="#booking" class="btn btn-gold" data-svc="'+q[7]+'">Записаться на бесплатную консультацию</a>';
+ if(innerWidth<900)$('qres').scrollIntoView({behavior:'smooth',block:'nearest'})};
+
+/* галерея */
+const G=[['rec2','g1'],['bluep','g2'],['lounge',''],['pink',''],['logo','g5'],['pinkp','g2'],['beige',''],['steril',''],['ext',''],['tv','']];
+let cur=G.map(g=>g[0]);
+$('gal').innerHTML=G.map((g,i)=>'<a href="'+src(g[0],1600)+'" data-i="'+i+'" class="'+g[1]+' reveal"><img loading="lazy" decoding="async" src="'+src(g[0],g[1]?1080:720)+'" alt="'+P[g[0]][3]+'"><span>'+P[g[0]][3]+'</span></a>').join('');
+const lb=$('lb'),lbi=lb.querySelector('img');let li=0;
+function show(i){li=(i+cur.length)%cur.length;lbi.dataset.try=0;lbi.src=src(cur[li],1600)}
+$('gal').onclick=e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();show(+a.dataset.i);lb.classList.add('on')};
+lb.querySelector('.x').onclick=()=>lb.classList.remove('on');lb.querySelector('.pv').onclick=()=>show(li-1);lb.querySelector('.nx').onclick=()=>show(li+1);
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
+let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(li+(d<0?1:-1))});
+
+/* отзывы из 2ГИС */
+const RV=[
+ ['Марина З.','декабрь 2025','Хорошая клиника. Вежливый персонал. Достойные врачи. Жанне Владимировне низкий поклон за золотые руки и такое бережное отношение к пациенту.'],
+ ['Наталья З.','апрель 2026','Удалила два верхних зуба мудрости. Первый был сложный, несколько раз делали снимки. Всё зажило отлично! Приятная обстановка, подробная консультация. Цена не космическая, а очень приемлемая.'],
+ ['Елена К.','март 2026','Сначала сводили ребёнка, 9 лет, обычно очень шумный, но тут даже слезы не проронил. Сегодня посетила сама: быстро, качественно и очень комфортно. Теперь всей семьёй только сюда.'],
+ ['Кирилл Д.','июнь 2026','Особенно большое спасибо доктору Арташесу Григорьевичу. Объясняет всё понятно, подбирает лечение грамотно. Удаление осуществил легко и просто.'],
+ ['Екатерина Б.','сентябрь 2026','В клинике чисто. Приятные и вежливые администраторы, подробно ответили на все вопросы. Врач квалифицированный, чистку сделал быстро, результатом довольна.'],
+ ['Мария Г.','апрель 2026','С первых минут стало понятно, что передо мной внимательный и очень компетентный специалист. Анестезии срабатывали отлично, лечение проходило спокойно и безболезненно.']
+];
+$('rvg').innerHTML=RV.map(r=>'<div class="rv reveal"><div class="st">★★★★★</div><p>'+r[2]+'</p><div class="au"><i>'+r[0][0]+'</i><span>'+r[0]+'<small>'+r[1]+' · 2ГИС</small></span></div></div>').join('');
+
+/* онлайн-запись */
+$('svc').innerHTML=['Консультация стоматолога'].concat(SV.filter(s=>s!=='Консультация стоматолога')).map(s=>'<option>'+s+'</option>').join('');
+const DN=['вс','пн','вт','ср','чт','пт','сб'];
+const today=new Date();const D=[];for(let i=0;i<14&&D.length<8;i++){const d=new Date(today);d.setDate(today.getDate()+i);D.push(d)}
+let selD=0,selT=null;
+$('days').innerHTML=D.map((d,i)=>'<button type="button" class="day'+(i?'':' on')+'" data-i="'+i+'"><small>'+(i===0?'сегодня':i===1?'завтра':DN[d.getDay()])+'</small><b>'+d.getDate()+'</b></button>').join('');
+function slots(d){const we=d.getDay()===0||d.getDay()===6;const a=we?10:9,b=we?16:20;const L=[];for(let h=a;h<=b;h++)L.push(h);return L}
+function busy(d,h){/* пример занятости: на готовом сайте приходит из расписания клиники */const s=(d.getDate()*7+h*13)%9;return s===0||s===4}
+function renderT(){const d=D[selD];const now=new Date();$('times').innerHTML=slots(d).map(h=>{const past=selD===0&&h<=now.getHours();const dis=past||busy(d,h);return '<button type="button" class="tm'+(selT===h&&!dis?' on':'')+'" data-h="'+h+'"'+(dis?' disabled':'')+'>'+h+':00</button>'}).join('')||'<span style="grid-column:1/-1;color:var(--mute);font-size:14px">На сегодня свободного времени нет, выберите другой день</span>';if(!$('times').querySelector('.tm:not(:disabled)'))$('times').innerHTML='<span style="grid-column:1/-1;color:var(--mute);font-size:14px">На этот день свободного времени нет, выберите другой</span>'}
+$('days').onclick=e=>{const b=e.target.closest('.day');if(!b)return;selD=+b.dataset.i;selT=null;$('days').querySelectorAll('.day').forEach(x=>x.classList.toggle('on',x===b));renderT()};
+$('times').onclick=e=>{const b=e.target.closest('.tm');if(!b||b.disabled)return;selT=+b.dataset.h;$('times').querySelectorAll('.tm').forEach(x=>x.classList.toggle('on',x===b))};
+renderT();
+document.addEventListener('click',e=>{const a=e.target.closest('[data-svc]');if(!a)return;const s=a.dataset.svc;const o=[...$('svc').options].find(x=>x.text===s);if(o)$('svc').value=o.value});
+$('form').onsubmit=async e=>{e.preventDefault();const f=e.target;const ph=f.phone.value.replace(/\D/g,'');
+ if(ph.length<10){f.phone.style.borderColor='#d0563a';f.phone.focus();return}f.phone.style.borderColor='';
+ if(selT===null){$('times').scrollIntoView({behavior:'smooth',block:'center'});$('times').animate([{transform:'translateX(0)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(0)'}],{duration:300});return}
+ const d=D[selD];const dd=d.toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'});
+ const text='Здравствуйте! Хочу записаться в АртДент.\nУслуга: '+f.svc.value+'\nКогда: '+dd+', '+selT+':00\nИмя: '+(f.name.value||'—')+'\nТелефон: '+f.phone.value+(f.comment.value?'\nКомментарий: '+f.comment.value:'');
+ $('mtext').textContent=text;$('mwa').href='https://wa.me/79587090707?text='+encodeURIComponent(text);try{await navigator.clipboard.writeText(text)}catch(_){}
+ $('modal').classList.add('on')};
+$('modal').onclick=e=>{if(e.target===$('modal')||e.target.closest('[data-close]'))$('modal').classList.remove('on')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('modal').classList.remove('on');lb.classList.remove('on');mnav.classList.remove('on')}if(!lb.classList.contains('on'))return;if(e.key==='ArrowLeft')show(li-1);if(e.key==='ArrowRight')show(li+1)});
+
+/* появление */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=((i%4)*70)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
