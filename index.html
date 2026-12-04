@@ -542,7 +542,7 @@ footer{padding:44px 0 120px;border-top:1px solid var(--line);color:var(--mute);f
    <div class="cr"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Адрес</small><b>Петрозаводск, проспект Ленина, 9</b></span></div>
    <div class="cr"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Телефон</small><b><a href="tel:+79587090707">+7 958 709-07-07</a></b></span></div>
    <div class="cr"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Режим работы</small><span class="hours"><span>Пн–Пт</span><span>9:00–21:00</span><span>Сб–Вс</span><span>10:00–17:00</span></span></span></div>
-   <div class="soc"><a href="https://wa.me/79587090707" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/+79587090707" target="_blank" rel="noopener">Telegram</a><a href="https://vk.ru/artdent.petrozavodsk" target="_blank" rel="noopener">ВКонтакте</a></div>
+   <div class="soc"><a href="https://t.me/+79587090707" target="_blank" rel="noopener">Telegram</a><a href="https://vk.me/artdent.petrozavodsk" target="_blank" rel="noopener">ВКонтакте</a></div>
   </div>
   <div class="map reveal">
    <iframe loading="lazy" title="АртДент на карте" src="https://www.openstreetmap.org/export/embed.html?bbox=34.3589%2C61.7889%2C34.3810%2C61.7951&amp;layer=mapnik&amp;marker=61.791981%2C34.369944"></iframe>
@@ -582,7 +582,7 @@ footer{padding:44px 0 120px;border-top:1px solid var(--line);color:var(--mute);f
   <p>Отправьте её в удобный мессенджер, и администратор подтвердит время. Текст заявки уже скопирован.</p>
   <pre id="mtext"></pre>
   <div class="bt">
-   <a class="btn btn-gold" id="mwa" href="https://wa.me/79587090707" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+   <a class="btn btn-gold" id="mwa" href="https://vk.me/artdent.petrozavodsk" target="_blank" rel="noopener">Отправить во ВКонтакте</a>
    <a class="btn btn-line" href="https://t.me/+79587090707" target="_blank" rel="noopener">Отправить в Telegram</a>
    <a class="btn btn-line" href="tel:+79587090707">Позвонить</a>
   </div>
@@ -692,7 +692,7 @@ $('form').onsubmit=async e=>{e.preventDefault();const f=e.target;const ph=f.phon
  if(selT===null){$('times').scrollIntoView({behavior:'smooth',block:'center'});$('times').animate([{transform:'translateX(0)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(0)'}],{duration:300});return}
  const d=D[selD];const dd=d.toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'});
  const text='Здравствуйте! Хочу записаться в АртДент.\nУслуга: '+f.svc.value+'\nКогда: '+dd+', '+selT+':00\nИмя: '+(f.name.value||'—')+'\nТелефон: '+f.phone.value+(f.comment.value?'\nКомментарий: '+f.comment.value:'');
- $('mtext').textContent=text;$('mwa').href='https://wa.me/79587090707?text='+encodeURIComponent(text);try{await navigator.clipboard.writeText(text)}catch(_){}
+ $('mtext').textContent=text;$('mwa').href='https://vk.me/artdent.petrozavodsk';try{await navigator.clipboard.writeText(text)}catch(_){}
  $('modal').classList.add('on')};
 $('modal').onclick=e=>{if(e.target===$('modal')||e.target.closest('[data-close]'))$('modal').classList.remove('on')};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('modal').classList.remove('on');lb.classList.remove('on');mnav.classList.remove('on')}if(!lb.classList.contains('on'))return;if(e.key==='ArrowLeft')show(li-1);if(e.key==='ArrowRight')show(li+1)});
